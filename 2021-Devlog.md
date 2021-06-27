@@ -1,5 +1,9 @@
 # 2021 Devlog
 
+### About
+
+This Devlog contains commentary about experiments with Lxroot, and about features that are not yet implemented.
+
 ### 20210627
 
 Today I tried to install and run Steam inside Lxroot.  I was partially successful.
