@@ -1,6 +1,6 @@
-2021 Devlog
+# 2021 Devlog
 
-20210627
+### 20210627
 
 Today I tried to install and run Steam inside Lxroot.  I was partially successful.
 
