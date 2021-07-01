@@ -1,10 +1,24 @@
-# 2021 Devlog
+#  2021 Devlog
 
-### About
+###  About
 
 This Devlog contains commentary about experiments with Lxroot, and about features that are not yet implemented.
 
-### 20210627
+
+###  20210701
+
+Steam will run inside Lxroot.  I suspect that the Ubuntu `steam-installer` package has unspecified dependencies, and that is why pages and graphics did not display successfully several days ago.  To run Steam inside Lxroot, I did the following:
+
+- Extracted the `casper/filesystem.squashfs` file from `ubuntu-21.04-desktop-amd64.iso`.
+- Extracted the Ubuntu userland from `casper/filesystem.squashfs`.
+- Installed my (unpublished) `lxdeb` shims that allow `apt-get` and `dpkg` to function inside an Lxroot.
+- Ran `apt-get install steam-installer`.
+- Ran `/usr/games/steam`.
+
+Steam then ran.  I was able to enable Proton, and install and run a Windows game, all inside Lxroot.
+
+
+###  20210627
 
 Today I tried to install and run Steam inside Lxroot.  I was partially successful.
 
