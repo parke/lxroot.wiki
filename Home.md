@@ -1,7 +1,7 @@
 ### Table of contents
 
 * [News](News)
-* Lxroot - a lightweight alternative to chroot and/or Docker.
+* Lxroot - a lightweight alternative to `chroot` and/or Docker.
   * [About](Lxroot)
   * [Installation](Lxroot_Installation)
   * [Demos](Demos)
