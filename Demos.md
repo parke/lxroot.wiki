@@ -1,6 +1,6 @@
 ### Lxroot demos
 
-  * [Demo 1 - install a Alpine Linux guest](#demo-1)
+  * [Demo 1 - install a Alpine Linux guest environment](#demo-1)
   * [Demo 2 - build Lxroot inside the Alpine guest](#demo-2)
   * [Demo 3 - nest a second Alpine guest inside the first guest](#demo-3)
 
@@ -24,4 +24,3 @@
 ### Demo 6
 
 ### Demo 7
-a
