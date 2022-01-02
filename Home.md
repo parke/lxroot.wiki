@@ -1,24 +1,19 @@
-### Lxroot & `vland` wiki table of contents
+### Table of contents
 
-* News
+* [News](News)
 * Lxroot
-  * About
-  * Installation
-  * Demos
-  * Guest userland compatibility
-  * CLI documentation
-  * Roadmap
+  * [About](Lxroot)
+  * [Installation](Lxroot_Installation)
+  * [Demos](Demos)
+  * [Guest userland compatibility](Compatibility)
+  * [CLI documentation](Lxroot_Documentation)
+  * [Roadmap](Roadmap)
 * `vland`
-  * About
-  * Installation
-  * Demo
-  * CLI documentation
-  * Roadmap
+  * [About](vland)
+  * [Installation](vland#Installation)
+  * [Demo](Demos#vland)
+  * [CLI documentation](vland_documentation)
+  * [Roadmap](Roadmap)
 * More information
-  * Similar tools
-
-
-
-Welcome to the Lxroot wiki!
-
-* [[2021 Devlog|2021-Devlog]]
+  * [Similar tools](Similar_tools)
+  * [2021 Devlog](2021-Devlog)
