@@ -117,7 +117,7 @@ $  ./vland  arch  -nr  --  pacman  -Syu  chromium
 $  ./vland  arch  -nx  --  chromium
 ```
 
-## Some comments
+**Some comments**
 
 *  By default, userlands are installed in `$HOME/vland`.
 *  `vland` uses `lxroot`. `vland` may also use the [`aria2c`](https://github.com/aria2/aria2) download utility.  If either or both are absent, `vland` will download and use statically compiled versions as needed.
