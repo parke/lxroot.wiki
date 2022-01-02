@@ -1,14 +1,14 @@
 ### Table of contents
 
 * [News](News)
-* Lxroot
+* Lxroot - a lightweight alternative to chroot and/or Docker.
   * [About](Lxroot)
   * [Installation](Lxroot_Installation)
   * [Demos](Demos)
   * [Guest userland compatibility](Compatibility)
   * [CLI documentation](Lxroot_Documentation)
   * [Roadmap](Roadmap)
-* `vland`
+* `vland` - a virtual userland manager
   * [About](vland)
   * [Installation](vland#Installation)
   * [Demo](Demos#vland)
