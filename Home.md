@@ -8,7 +8,7 @@
   * [Guest userland compatibility](Compatibility)
   * [CLI documentation](Lxroot_Documentation)
   * [Roadmap](Roadmap)
-* `vland` - a virtual userland manager
+* `vland` - a virtual userland manager.
   * [About](vland)
   * [Installation](vland#Installation)
   * [Demo](Demos#vland)
