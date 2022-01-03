@@ -24,3 +24,6 @@ Welcome to the Lxroot wiki.  The wiki is currently **undergoing heavy developmen
   * [2021 Devlog](2021-Devlog)
   * [Page A](Page name with spaces)
   * [Page B](Page_name_without_spaces)
+
+[Page A](Page name with spaces)
+[Page B](Page_name_without_spaces)
