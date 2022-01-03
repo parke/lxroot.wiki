@@ -1,2 +1,9 @@
-Lxroot about tutorial manpage  
-`vland` about tutorial manpage
+*  Home
+*  Lxroot
+   *  about
+   *  tutorial
+   *  manpage
+*  `vland`
+   *  about
+   *  tutorial
+   *  manpage
