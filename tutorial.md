@@ -24,7 +24,7 @@ $  make    -C lxroot-master  test
 $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 ```
 
-**Explanation**
+**Commentary**
 *  Line 1 downloads the Lxroot source code as a zipfile.
 *  Line 2 unzips the source code.
 *  Line 3 builds and tests the `lxroot` command.
@@ -34,7 +34,7 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 ***
 
 
-###  Tutorial 2 - Install Alpine Linux in a guest userland
+###  Tutorial 3 - Install Alpine Linux in a guest userland
 
 **Introduction**
 *  Tutorial 2 continues from the end of Tutorial 1.
@@ -56,7 +56,7 @@ $  id
 $  cat  /etc/issue
 ```
 
-**Explanation**
+**Commentary**
 *  Line 1 downloads an Alpine minirootfs tarball.
 *  Line 2 extracts the tarball.
 *  Line 3 renames the extracted directory for convenience.
@@ -72,10 +72,10 @@ $  cat  /etc/issue
 ***
 
 
-###  Tutorial 3 - Build Lxroot inside the guest
+###  Tutorial 4 - Build Lxroot inside the guest
 
 **Introduction**
-*  Tutorial 3 continues from the end of tutorial 2.
+*  Tutorial 4 continues from the end of tutorial 3.
 
 **Commands**
 ```
@@ -90,7 +90,7 @@ $  lxroot   -n   ./guest/
   #  exit
 ```
 
-**Explanation**
+**Commentary**
 *  Line 1 runs `apk update` inside the guest as simulated root.
 *  Line 2 runs `apk add build-base` inside the guest as simulated root.
 *  Line 3 runs an interactive shell inside the guest.
@@ -106,11 +106,11 @@ $  lxroot   -n   ./guest/
 ***
 
 
-###  Tutorial 4 - Nest a second guest inside the first guest
+###  Tutorial 5 - Nest a second guest inside the first guest
 
 **Introduction**
-*  Tutorial 4 continues from the end of tutorial 3.
-*  Tutorial 4 nests a second guest inside the first guest.
+*  Tutorial 5 continues from the end of tutorial 5.
+*  Tutorial 5 nests a second guest inside the first guest.
 
 **Commands**
 ```
@@ -128,7 +128,7 @@ $  lxroot    -n  ./guest/
   $  exit
 ```
 
-**Explanation**
+**Commentary**
 *  Line 1 shows the process uid/gid on the host.
 *  Line 2 enters the guest userland.
 *  Line 3 adds `lxroot` to your `PATH` inside the guest.
@@ -149,4 +149,4 @@ $  lxroot    -n  ./guest/
 ###  See also: the `vland` tutorials
 
 * `vland` is a high-level convenience wrapper around Lxroot.
-*  Therefore, you may also wish to read the `vland` tutorials.
+*  Therefore, you may also wish to read [the `vland` tutorials](/parke/vland/wiki/tutorial).
