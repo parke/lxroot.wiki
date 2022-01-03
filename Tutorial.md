@@ -111,6 +111,7 @@ $  lxroot    -n  ./guest/
     #  apk   update
     #  exit
   $  exit
+```
 
 ***
 
@@ -176,9 +177,11 @@ $
 
 ###  Tutorial 11 - create a static build of `aria2c`
 
-For certain downloads, `vland` uses the `aria2c` download utility.  If `aria2c` is not installed on the host system, `vland` will download a static bulid of `aria2c`.  Tutorial 11 shows how I use `vland` to create a static build of `aria2c`.
-
-Tutorial 11 is independent of the other tutorials.
+Introduction
+*  For certain downloads, `vland` uses the `aria2c` download utility.
+*  If `aria2c` is not installed on the host system, `vland` will download a static bulid of `aria2c`.
+*  Tutorial 11 shows how I use `vland` to create a static build of `aria2c`.
+*  Tutorial 11 is independent of the other tutorials.
 
 ```
 $  wget     TODO
@@ -194,3 +197,4 @@ Explanation:
    *  builds custom versions of key libraries
    *  builds a static build of `aria2c`
 
+***
