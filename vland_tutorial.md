@@ -7,7 +7,7 @@
   * [Tutorial 5 - Build Arch's Lua package inside the guest](#todo)
   * [Tutorial 6 - Build Arch's Chromium package inside the guest](#todo)
   * [Tutorial 7 - Create a static build of `aria2c`](#todo)
-  * [See also: The Lxroot tutorials](#todo)
+  * [The Lxroot tutorials](#todo)
 
 
 ***
@@ -159,7 +159,7 @@ $  ls  -lh
 ***
 
 
-###  See also: The Lxroot tutorials
+###  The Lxroot tutorials
 
 *  Lxroot is the low level virtualization tool that powers `vland`.
 *  Therefore, you may also wish to read the [Lxroot tutorials](Lxroot_tutorial).
