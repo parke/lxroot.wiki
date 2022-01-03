@@ -5,7 +5,7 @@
 `vland` allows non-root users, on x86_64 Linux systems, to install "virtual userlands" (also called "userlands", "guest userlands", or "guests") and then run programs inside those userlands.
 
 More specifically:
-*  `vland` automates the process of downloading, installing, and performing the essential configuration of userlands.
+*  `vland` automates the process of downloading, installing, and performing the essential configuration of a userland.
 *  After installing a userland, `vland` can also execute programs, including interactive shells, inside that userland.
 *  At present, `vland` can install userlands for: Alpine, Arch, and Void.
 
