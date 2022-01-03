@@ -86,7 +86,7 @@ $  ./vland  arch  -nr  --  pacman  -Syu  chromium
 ###  Tutorial 4 - Run Chromium inside the guest
 
 **Introduction**
-Tutorial 4 continues from the end of tutorial 3.
+*  Tutorial 4 continues from the end of tutorial 3.
 
 **Commands**
 ```
