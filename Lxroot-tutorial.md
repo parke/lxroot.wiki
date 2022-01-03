@@ -1,6 +1,6 @@
 ###  Lxroot tutorials
 *  [Tutorial 1 - Install Lxroot](#demo-1)
-*  [Tutorial 2 - Use Lxroot to install Alpine Linux in a guest userland](#demo-2)
+*  [Tutorial 2 - Use Lxroot to install Alpine Linux in a guest](#demo-2)
 *  [Tutorial 3 - Build Lxroot inside the guest](#demo-3)
 *  [Tutorial 4 - Nest a second guest inside the first guest](#demo-4)
 *  [See also: the `vland` tutorials](#demo-5)
