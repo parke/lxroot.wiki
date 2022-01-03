@@ -85,12 +85,12 @@ Explanation:
 *  Line 2 runs `apk add build-base` inside the guest as simulated root.
 *  Line 3 runs an interactive shell inside the guest.
 *  Lines 4-9 are run inside the guest.
-  *  Line 4 displays the current working directory.
-  *  Line 5 displays the process UID.
-  *  Line 6 downloads the Lxroot source code.
-  *  Line 7 extracts the Lxroot source code.
-  *  Line 8 builds and tests Lxroot.
-  *  Line 9 exits the guest.
+   *  Line 4 displays the current working directory.
+   *  Line 5 displays the process UID.
+   *  Line 6 downloads the Lxroot source code.
+   *  Line 7 extracts the Lxroot source code.
+   *  Line 8 builds and tests Lxroot.
+   *  Line 9 exits the guest.
 
 ***
 
