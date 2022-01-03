@@ -8,5 +8,5 @@ More specifically: `vland` automates the process of downloading, installing, and
 
 For more information, please see the following pages:
 *  [tutorials](vland_tutorial) - tutorials, including download and installation instructions
-*  [man page](vland_manpage) - the man page for `vland`.
+*  [man page](vland_manpage) - the man page for `vland`
 *  [wiki](Home) - Lxroot's wiki is the primary source for more information about `vland`.
