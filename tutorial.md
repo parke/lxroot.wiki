@@ -13,7 +13,7 @@
 ### Tutorial 1 - Install Lxroot
 
 **Introduction**
-*  Run the following commands in your shell to install Lxroot.
+*  In Tutorial 1, we install Lxroot by running the below commands.
 *  Root access is not required.
 
 **Commands**
@@ -36,14 +36,9 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 
 ### Tutorial 2 - Manually create an Alpine Linux guest userland
 
-
-***
-
-
-###  Tutorial 3 - Use Lxroot to enter the guest
-
 **Introduction**
-*  Tutorial 2 continues from the end of Tutorial 1.
+*  In tutorial 2, we manually create an Alpine Linux guest userland.
+*  A guest userland is simply a directory that contains the userland's files.
 *  Tutorial 2 assumes your machine is `x86_64`.  (If not, adjust accordingly.)
 
 **Commands**
@@ -51,6 +46,27 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 $  wget    https://dl-cdn.alpinelinux.org/alpine/v3.15/releases/x86_64/alpine-minirootfs-3.15.0-x86_64.tar.gz
 $  tar     xzf  alpine-minirootfs-3.15.0-x86_64.tar.gz
 $  mv      TODO  guest
+$  cp      -i  /etc/resolv.conf  ./guest/etc/
+$  mkdir   -p  ./guest/$HOME
+```
+
+**Commentary**
+*  Line 1 downloads an Alpine minirootfs tarball.
+*  Line 2 extracts the tarball.
+*  Line 3 renames the extracted directory for convenience.
+
+
+***
+
+
+###  Tutorial 3 - Use Lxroot to enter the guest
+
+**Introduction**
+*  Tutorial 3 continues from the end of tutorial 2.
+*  In tutorial 3, we use the `lxroot` command to run an interactive shell in the guest.
+
+**Commands**
+```
 $  lxroot  -n  -r  ./guest/
   #  pwd
   #  id
@@ -63,9 +79,6 @@ $  cat  /etc/issue
 ```
 
 **Commentary**
-*  Line 1 downloads an Alpine minirootfs tarball.
-*  Line 2 extracts the tarball.
-*  Line 3 renames the extracted directory for convenience.
 *  Line 4 `lxroot`s into the extracted directory.
 *  On line 4, `-n` grants network access inside the guest.
 *  On line 4  `-r` simulates UID = 0 (i.e. root) inside the guest.
