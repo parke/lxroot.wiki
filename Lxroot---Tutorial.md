@@ -1,17 +1,19 @@
 ### Lxroot tutorials
 
-  * [Tutorial 1 - install Lxroot](#demo-1)
-  * [Tutorial 2 - install Alpine Linux in a guest userland](#demo-2)
-  * [Tutorial 3 - build Lxroot inside the guest](#demo-3)
-  * [Tutorial 4 - nest a second guest inside the first guest](#demo-4)
+  * [Tutorial 1 - Install Lxroot](#demo-1)
+  * [Tutorial 2 - Use Lxroot to install Alpine Linux in a guest userland](#demo-2)
+  * [Tutorial 3 - Build Lxroot inside the guest](#demo-3)
+  * [Tutorial 4 - Nest a second guest inside the first guest](#demo-4)
 
 ### `vland` tutorials
 
-  * [Tutorial 5 - install vland](#demo-5)
-  * [Tutorial 6 - install Arch Linux in a guest userland](#demo-6)
-  * [Tutorial 7 - install the Chromium browser inside the guest](#demo-7)
-  * [Tutorial 8 - run Chromium inside the guest](#demo-8)
-  * [Tutorial 9 - build Arch's Lua package inside the guest](#demo-9)
+Note:  The `vland` tutorials may be used independently from the 
+
+  * [Tutorial 5 - Install `vland`](#demo-5)
+  * [Tutorial 6 - Use `vland` to install Arch Linux in a guest userland](#demo-6)
+  * [Tutorial 7 - Install the Chromium browser inside the guest](#demo-7)
+  * [Tutorial 8 - Run Chromium inside the guest](#demo-8)
+  * [Tutorial 9 - Build Arch's Lua package inside the guest](#demo-9)
   * [Tutorial 10 - build Arch's Chromium package inside the guest](#demo-9)
   * [Tutorial 11 - build a statically linked Aria2 client](#demo-10)
 
