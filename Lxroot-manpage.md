@@ -1,1 +1,1 @@
-# Lxroot Documentation
+Lxroot manpage
