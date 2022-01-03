@@ -13,7 +13,7 @@
 ***
 
 
-###  Tutorial 1 - Install vland
+###  Tutorial 1 - Install `vland`
 
 **Introduction**
 *  Tutorial 1 shows how to install `vland`.
