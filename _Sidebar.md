@@ -1,2 +1,2 @@
-Lxroot about tutorial manpage
+Lxroot about tutorial manpage  
 `vland` about tutorial manpage
