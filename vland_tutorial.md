@@ -13,7 +13,7 @@
 ***
 
 
-###  Tutorial 1 - Install `vland`
+##  Tutorial 1 - Install `vland`
 
 **Introduction**
 *  Tutorial 1 shows how to install `vland`.
@@ -37,7 +37,7 @@ $  ./vland  --help
 ***
 
 
-###  Tutorial 2 - Install Arch Linux in a guest userland
+##  Tutorial 2 - Install Arch Linux in a guest userland
 
 **Introduction**
 * Tutorial 2 continues from the end of tutorial 1.
@@ -62,7 +62,7 @@ $  ./vland  arch  -nr
 ***
 
 
-###  Tutorial 3 - Install the Chromium browser inside `arch`
+##  Tutorial 3 - Install the Chromium browser inside `arch`
 
 **Introduction**
 *  Tutorial 3 continues from the end of tutorial 2.
@@ -83,7 +83,7 @@ $  ./vland  arch  -nr  --  pacman  -Syu  chromium
 ***
 
 
-###  Tutorial 4 - Run Chromium inside the guest
+##  Tutorial 4 - Run Chromium inside the guest
 
 **Introduction**
 *  Tutorial 4 continues from the end of tutorial 3.
@@ -104,7 +104,7 @@ $  ./vland  arch  -nx  --  chromium
 ***
 
 
-###  Tutorial 5 - Build Arch's Lua package
+##  Tutorial 5 - Build Arch's Lua package
 
 **Introduction**
 *  Let's try to build Arch's Lua package.
@@ -127,13 +127,13 @@ $  ./vland  arch  -n   --  TODO_build_package
 ***
 
 
-###  Tutorial 6 - build Arch's Chromium package
+##  Tutorial 6 - build Arch's Chromium package
 
 
 ***
 
 
-###  Tutorial 7 - create a static build of `aria2c`
+##  Tutorial 7 - create a static build of `aria2c`
 
 **Introduction**
 *  For certain downloads, `vland` uses the `aria2c` download utility.
@@ -159,7 +159,7 @@ $  ls  -lh
 ***
 
 
-###  See also: the Lxroot tutorials
+##  See also: the Lxroot tutorials
 
 *  Lxroot is the low level virtualization tool that powers `vland`.
 *  Therefore, you may also wish to read the [Lxroot tutorials](Lxroot_tutorial).
