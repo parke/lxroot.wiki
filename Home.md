@@ -6,11 +6,11 @@ Welcome to the Lxroot wiki.  The wiki is currently **undergoing heavy developmen
 ### Table of contents
 
 * [News](News)
-* Lxroot - a lightweight alternative to `chroot` and/or Docker.
+* Lxroot - a lightweight alternative to `chroot` and/or Docker
   * [About](Lxroot)
   * [Tutorial](Lxroot_tutorial)
   * [man page](Lxroot_manpage)
-* `vland` - a virtual userland manager.
+* `vland` - a virtual userland manager
   * [About](vland)
   * [Tutorial](vland_tutorial)
   * [man page](vland_manpage)
