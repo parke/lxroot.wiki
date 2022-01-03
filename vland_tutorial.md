@@ -51,9 +51,11 @@ $  ./vland  arch  -nr
 ```
 
 **Commentary**
-*  Line 1 creates the `arch` userland.
+*  Line 1 creates a userland named `arch`.
+*  Line 1 also installs Arch Linux in the `arch` userland.
 *  Typically, the userland will be created at `$HOME/vland/land/arch`.
-*  If `lxroot` and/or `aria2c` are not installed on the host, `vland` will automatically download and use static builds of each`.
+*  Fyi, the full syntax of `--create` is:  `vland  --create  distro  [userland]  [overlay]`
+*  If `lxroot` and/or `aria2c` are not installed on the host, then `vland` will automatically download and use static builds of each.
 
 
 ***
