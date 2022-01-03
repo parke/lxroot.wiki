@@ -8,24 +8,12 @@ Welcome to the Lxroot wiki.  The wiki is currently **undergoing heavy developmen
 * [News](News)
 * Lxroot - a lightweight alternative to `chroot` and/or Docker.
   * [About](Lxroot)
-  * [Installation](Lxroot_Installation)
-  * [Demos](Demos)
-  * [Guest userland compatibility](Compatibility)
-  * [CLI documentation](Lxroot_Documentation)
-  * [Roadmap](Roadmap)
+  * [Tutorial](Lxroot_tutorial)
+  * [man page](Lxroot_manpage)
 * `vland` - a virtual userland manager.
   * [About](vland)
-  * [Installation](vland#Installation)
-  * [Demo](Demos#vland)
-  * [CLI documentation](vland_documentation)
-  * [Roadmap](Roadmap)
+  * [Tutorial](vland_tutorial)
+  * [man page](vland_manpage)
 * More information
   * [Similar tools](Similar_tools)
   * [2021 Devlog](2021-Devlog)
-  * [Page A](Page name with spaces)
-  * [Page B](Page_name_without_spaces)
-
-[Page A](Page name with spaces)
-[Page B](Page_name_without_spaces)
-
-[Foo](Lxroot_manpage)
