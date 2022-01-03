@@ -14,6 +14,3 @@ Welcome to the Lxroot wiki.  The wiki is currently **undergoing heavy developmen
   * [About](vland)
   * [Tutorial](vland_tutorial)
   * [man page](vland_manpage)
-* More information
-  * [Similar tools](Similar_tools)
-  * [2021 Devlog](2021-Devlog)
