@@ -33,7 +33,7 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 ***
 
 
-###  Tutorial 2 - Unstall Alpine Linux in a guest userland
+###  Tutorial 2 - Install Alpine Linux in a guest userland
 
 **Introduction**
 *  Tutorial 2 continues from the end of Tutorial 1.
