@@ -1,9 +1,10 @@
 #  Lxroot tutorials
-*  [Tutorial 1 - Install Lxroot](#demo-1)
-*  [Tutorial 2 - Use Lxroot to install Alpine Linux in a guest](#demo-2)
-*  [Tutorial 3 - Build Lxroot inside the guest](#demo-3)
-*  [Tutorial 4 - Nest a second guest inside the first guest](#demo-4)
-*  [See also: the `vland` tutorials](#demo-5)
+*  [Tutorial 1 - Install Lxroot](#todo)
+*  [Tutorial 2 - Manually create an Alpine Linux guest userland](#todo)
+*  [Tutorial 3 - Use Lxroot to enter the guest](#todo)
+*  [Tutorial 4 - Build Lxroot inside the guest](#todo)
+*  [Tutorial 5 - Nest a second guest inside the first guest](#todo)
+*  [See also: the `vland` tutorials](#todo)
 
 
 ***
@@ -145,7 +146,7 @@ $  lxroot    -n  ./guest/
 ***
 
 
-###  See also  -  The `vland` tutorials
+###  See also: the `vland` tutorials
 
 * `vland` is a high-level convenience wrapper around Lxroot.
 *  Therefore, you may also wish to read the `vland` tutorials.
