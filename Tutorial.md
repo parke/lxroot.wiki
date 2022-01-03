@@ -36,7 +36,8 @@ Tutorial 2:
 ```
 $  wget    https://dl-cdn.alpinelinux.org/alpine/v3.15/releases/x86_64/alpine-minirootfs-3.15.0-x86_64.tar.gz
 $  tar     xzf  alpine-minirootfs-3.15.0-x86_64.tar.gz
-$  lxroot  -n  -r  TODO
+$  mv      TODO  guest
+$  lxroot  -n  -r  ./guest/
   #  pwd
   #  id
   #  cat   /etc/issue
@@ -44,21 +45,64 @@ $  lxroot  -n  -r  TODO
   #  exit
 $  pwd
 $  id
+$  cat  /etc/issue
 ```
 
 Explanation:
-*  `lxroot -n` grants network access
-*  `lxroot -r` simulates UID = 0 (i.e. root)
-*  `-n` and `-r` can be combined into `-nr`
-*  The indented commands are run inside the guest userland.
+*  Line 1 downloads an Alpine minirootfs tarball.
+*  Line 2 extracts the tarball.
+*  Line 3 renames the extracted directory for convenience.
+*  Line 4 `lxroot`s into the extracted directory.
+*  On line 4, `-n` grants network access inside the guest.
+*  On line 4  `-r` simulates UID = 0 (i.e. root) inside the guest.
+*  On line 4, `-n` and `-r` could be combined into `-nr`.
+*  Lines 5-9 (the indented lines) are run inside the guest userland.
+*  Line 9 exits the guest userland.
+*  Lines 10-11 are run on the host.
 
 ***
 
 ###  Tutorial 3 - build Lxroot inside the guest
 
+Tutorial 3 continues from the end of tutorial 2.
+
+```
+$  lxroot  -nr  ./guest/  --  apk  update
+$  lxroot  -nr  ./guest/  --  apk  add  build-base
+$  lxroot  -n   ./guest/
+  $  pwd     #  display the current working directory
+  $  id      #  display the current UID
+  $  wget    -O lxroot.zip  https://github.com/parke/lxroot/archive/refs/heads/master.zip  
+  $  unzip   lxroot.zip
+  $  make    -C lxroot-master  test
+  #  exit
+```
+
+Explanation:
+*  Line 1 runs `apk update` inside the guest as simulated root.
+*  Line 2 runs `apk add build-base` inside the guest as simulated root.
+*  Line 3 runs an interactive shell inside the guest.
+*  The remaining lines are run inside the interactive shell.
+
 ***
 
 ###  Tutorial 4 - nest a second guest inside the first guest
+
+Tutorial 4 continues from the end of tutorial 3.
+
+```
+$  lxroot  -n  ./guest/
+  $  pwd  #  display the current working directory
+  $  id    #  display the current UID
+  $  cat  /etc/issue
+  
+
+
+  $  pwd
+  $  id
+  
+
+
 
 ***
 
