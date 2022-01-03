@@ -155,4 +155,4 @@ $  lxroot    -n  ./guest/
 ###  See also: the `vland` tutorials
 
 * `vland` is a high-level convenience wrapper around Lxroot.
-*  Therefore, you may also wish to read [the `vland` tutorials](/parke/vland/wiki/tutorial).
+*  Therefore, you may also wish to read the [`vland` tutorials](/parke/vland/wiki/tutorial).
