@@ -18,6 +18,8 @@
 
 ### Tutorial 1 - install Lxroot
 
+Run the following commands in your shell to install Lxroot.  Root access is not required.
+
 ```
 $  wget    -O lxroot.zip  https://github.com/parke/lxroot/archive/refs/heads/master.zip  
 $  unzip   lxroot.zip
@@ -67,14 +69,14 @@ Explanation:
 Tutorial 3 continues from the end of tutorial 2.
 
 ```
-$  lxroot  -nr  ./guest/  --  apk  update
-$  lxroot  -nr  ./guest/  --  apk  add  build-base
-$  lxroot  -n   ./guest/
-  $  pwd     #  display the current working directory
-  $  id      #  display the current UID
-  $  wget    -O lxroot.zip  https://github.com/parke/lxroot/archive/refs/heads/master.zip  
-  $  unzip   lxroot.zip
-  $  make    -C lxroot-master  test
+$  lxroot   -nr  ./guest/  --  apk  update
+$  lxroot   -nr  ./guest/  --  apk  add  build-base
+$  lxroot   -n   ./guest/
+  $  pwd
+  $  id
+  $  wget   -O lxroot.zip  https://github.com/parke/lxroot/archive/refs/heads/master.zip  
+  $  unzip  lxroot.zip
+  $  make   -C lxroot-master  test
   #  exit
 ```
 
@@ -82,7 +84,13 @@ Explanation:
 *  Line 1 runs `apk update` inside the guest as simulated root.
 *  Line 2 runs `apk add build-base` inside the guest as simulated root.
 *  Line 3 runs an interactive shell inside the guest.
-*  The remaining lines are run inside the interactive shell.
+*  Lines 4-9 are run inside the guest.
+  *  Line 4 displays the current working directory.
+  *  Line 5 displays the process UID.
+  *  Line 6 downloads the Lxroot source code.
+  *  Line 7 extracts the Lxroot source code.
+  *  Line 8 builds and tests Lxroot.
+  *  Line 9 exits the guest.
 
 ***
 
