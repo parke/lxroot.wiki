@@ -17,3 +17,5 @@
 * More information
   * [Similar tools](Similar_tools)
   * [2021 Devlog](2021-Devlog)
+  * [Page A](Page name with spaces)
+  * [Page B](Page_name_without_spaces)
