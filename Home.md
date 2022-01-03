@@ -27,3 +27,5 @@ Welcome to the Lxroot wiki.  The wiki is currently **undergoing heavy developmen
 
 [Page A](Page name with spaces)
 [Page B](Page_name_without_spaces)
+
+[Foo](Lxroot_manpage)
