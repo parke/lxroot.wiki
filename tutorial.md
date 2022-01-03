@@ -34,7 +34,13 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 ***
 
 
-###  Tutorial 3 - Install Alpine Linux in a guest userland
+### Tutorial 2 - Manually create an Alpine Linux guest userland
+
+
+***
+
+
+###  Tutorial 3 - Use Lxroot to enter the guest
 
 **Introduction**
 *  Tutorial 2 continues from the end of Tutorial 1.
