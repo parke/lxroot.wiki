@@ -4,8 +4,8 @@
   * [Tutorial 2 - Use `vland` to install Arch Linux in a guest userland](#todo)
   * [Tutorial 3 - Install the Chromium browser inside the guest](#todo)
   * [Tutorial 4 - Run Chromium inside the guest](#todo)
-  * [Tutorial 5 - Build Arch's Lua package inside the guest](#todo)
-  * [Tutorial 6 - Build Arch's Chromium package inside the guest](#todo)
+  * [Tutorial 5 - Build Arch's Lua package](#todo)
+  * [Tutorial 6 - Build Arch's Chromium package](#todo)
   * [Tutorial 7 - Create a static build of `aria2c`](#todo)
   * [See also: the Lxroot tutorials](#todo)
 
@@ -62,7 +62,7 @@ $  ./vland  arch  -nr
 ***
 
 
-##  Tutorial 3 - Install the Chromium browser inside `arch`
+##  Tutorial 3 - Install the Chromium browser inside the guest
 
 **Introduction**
 *  Tutorial 3 continues from the end of tutorial 2.
