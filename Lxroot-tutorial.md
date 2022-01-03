@@ -5,18 +5,6 @@
   * [Tutorial 3 - Build Lxroot inside the guest](#demo-3)
   * [Tutorial 4 - Nest a second guest inside the first guest](#demo-4)
 
-### `vland` tutorials
-
-Note:  The `vland` tutorials may be used independently from the 
-
-  * [Tutorial 5 - Install `vland`](#demo-5)
-  * [Tutorial 6 - Use `vland` to install Arch Linux in a guest userland](#demo-6)
-  * [Tutorial 7 - Install the Chromium browser inside the guest](#demo-7)
-  * [Tutorial 8 - Run Chromium inside the guest](#demo-8)
-  * [Tutorial 9 - Build Arch's Lua package inside the guest](#demo-9)
-  * [Tutorial 10 - build Arch's Chromium package inside the guest](#demo-9)
-  * [Tutorial 11 - build a statically linked Aria2 client](#demo-10)
-
 
 ***
 
@@ -152,102 +140,5 @@ $  lxroot    -n  ./guest/
 *  Line 11 exits the nested guest.
 *  Line 12 exits the guest.
 
-
-***
-
-
-###  Tutorial 5 - install vland
-
-Tutorial 5 is independent of tutorial 1-4.
-
-```
-$  wget  TODO
-$  chmod  +x  ./vland
-$  ./vland
-```
-
-
-***
-
-
-###  Tutorial 6 - install Arch Linux in a guest userland
-
-Tutorial 6 continues from the end of tutorial 5.
-
-```
-$  ./vland  --create  arch
-$  ./vland  arch  -nr
-  #  pwd
-  #  id
-  #  exit
-```
-
-
-***
-
-
-###  Tutorial 7 - install the Chromium browser inside the guest
-
-Tutorial 7 continues from the end of tutorial 6.
-
-```
-$  ./vland  arch  -nr  --  pacman  -Syu  chromium
-```
-
-
-***
-
-
-###  Tutorial 8 - run Chromium inside the guest
-
-Tutorial 8 continues from the end of tutorial 7.
-
-```
-$  ./vland  arch  -nx  --  chromium
-```
-
-
-***
-
-
-###  Tutorial 9 - build Arch's Lua package
-
-Tutorial 9 continues from the end of tutorial 7
-
-```
-$  
-```
-
-
-***
-
-
-###  Tutorial 10 - build Arch's Chromium package
-
-
-***
-
-
-###  Tutorial 11 - create a static build of `aria2c`
-
-Introduction
-*  For certain downloads, `vland` uses the `aria2c` download utility.
-*  If `aria2c` is not installed on the host system, `vland` will download a static bulid of `aria2c`.
-*  Tutorial 11 shows how I use `vland` to create a static build of `aria2c`.
-*  Tutorial 11 is independent of the other tutorials.
-
-```
-$  wget     TODO
-$  /bin/sh  aria2c-static.sh  --run
-$  ls  -lh
-```
-
-Explanation:
-*  Line 1 downloads my `aria2c-static.sh` script.
-*  Line 2 runs my `aria2c-static.sh` script.  This script:
-   *  installs vland
-   *  installs a Void Linux userland
-   *  builds custom versions of key libraries
-   *  builds a static build of `aria2c`
 
 ***
