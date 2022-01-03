@@ -161,5 +161,5 @@ $  ls  -lh
 
 ###  See also: The Lxroot tutorials
 
-*  Lxroot is the low level virtualization tool that powers `vland`
+*  Lxroot is the low level virtualization tool that powers `vland`.
 *  Therefore, you may also wish to read the [Lxroot tutorials](Lxroot_tutorial).
