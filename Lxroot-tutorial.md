@@ -26,7 +26,7 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 **Explanation**
 *  Line 1 downloads the Lxroot source code as a zipfile.
 *  Line 2 unzips the source code.
-*  Line 3 builds and tests the Lxroot source code.
+*  Line 3 builds and tests the `lxroot` command.
 *  Line 4 adds `lxroot` to your `PATH`.
 
 
