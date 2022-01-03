@@ -105,10 +105,11 @@ $  lxroot   -n   ./guest/
 ***
 
 
-###  Tutorial 4 - nest a second guest inside the first guest
+###  Tutorial 4 - Nest a second guest inside the first guest.
 
 **Introduction**
 *  Tutorial 4 continues from the end of tutorial 3.
+*  Tutorial 4 nests a second guest inside the first guest.
 
 **Commands**
 ```
