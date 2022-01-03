@@ -37,6 +37,7 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 ### Tutorial 2 - Manually create an Alpine Linux guest userland
 
 **Introduction**
+*  Tutorial 2 continues from the end of tutorial 1.
 *  In tutorial 2, we manually create an Alpine Linux guest userland.
 *  A guest userland is simply a directory that contains the userland's files.
 *  Tutorial 2 assumes your machine is `x86_64`.  (If not, adjust accordingly.)
