@@ -9,7 +9,7 @@
 ***
 
 
-### Tutorial 1 - install Lxroot
+### Tutorial 1 - Install Lxroot
 
 **Introduction**
 *  Run the following commands in your shell to install Lxroot.
@@ -33,7 +33,7 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 ***
 
 
-###  Tutorial 2 - install Alpine Linux in a guest userland
+###  Tutorial 2 - Unstall Alpine Linux in a guest userland
 
 **Introduction**
 *  Tutorial 2 continues from the end of Tutorial 1.
@@ -71,7 +71,7 @@ $  cat  /etc/issue
 ***
 
 
-###  Tutorial 3 - build Lxroot inside the guest
+###  Tutorial 3 - Build Lxroot inside the guest
 
 **Introduction**
 *  Tutorial 3 continues from the end of tutorial 2.
@@ -105,7 +105,7 @@ $  lxroot   -n   ./guest/
 ***
 
 
-###  Tutorial 4 - Nest a second guest inside the first guest.
+###  Tutorial 4 - Nest a second guest inside the first guest
 
 **Introduction**
 *  Tutorial 4 continues from the end of tutorial 3.
@@ -143,3 +143,9 @@ $  lxroot    -n  ./guest/
 
 
 ***
+
+
+###  See also  -  The `vland` tutorials
+
+* `vland` is a high-level convenience wrapper around Lxroot.
+*  Therefore, you may also wish to read the `vland` tutorials.
