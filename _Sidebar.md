@@ -1,4 +1,5 @@
 *  [Home](Home)
+*  [News](News)
 *  [Lxroot](Lxroot)
    *  [tutorial](Lxroot_tutorial)
    *  [manpage](Lxroot_manpage)
