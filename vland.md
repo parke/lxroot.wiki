@@ -1,1 +1,12 @@
-vland
+# `vland` - a virtual userland manager
+
+`vland` is a virtual userland manager for x86_64 Linux, written in Dash shell.
+
+`vland` allows non-root users, on x86_64 Linux systems, to install "virtual userlands" (also called "userlands", "guest userlands", or "guests") and then run programs inside those userlands.
+
+More specifically: `vland` automates the process of downloading, installing, and performing the essential configuration of userlands.  After installing a userland, `vland` can also execute programs, including interactive shells, inside that userland.  `vland`'s virutalization is provided via [Lxroot](https://github.com/parke/lxroot).  (Lxroot itself uses unprivileged Linux namespaces.)  Both `vland` and Lxroot are designed to be lightweight and flexible.  `vland` is, more or less, an opinionated, high level, convenience wrapper around Lxroot.
+
+For more information, please see the following pages:
+*  [tutorials](vland_tutorial) - tutorials, including download and installation instructions
+*  [man page](vland_manpage) - the man page for `vland`.
+*  [Wiki](Home) - Lxroot's wiki is the primary source for more information about `vland`.
