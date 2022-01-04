@@ -1,6 +1,6 @@
 #  Lxroot tutorials
-*  [Tutorial 1 - Install Lxroot](#todo)
-*  [Tutorial 2 - Manually create an Alpine Linux guest userland](#todo)
+*  [Tutorial 1 - Install Lxroot](#tutorial-1---install-lxroot)
+*  [Tutorial 2 - Manually create an Alpine Linux guest userland](#tutorial-2---manually-create-an-alpine-linux-guest-userland)
 *  [Tutorial 3 - Use Lxroot to enter the guest](#todo)
 *  [Tutorial 4 - Build Lxroot inside the guest](#todo)
 *  [Tutorial 5 - Nest a second guest inside the first guest](#todo)
