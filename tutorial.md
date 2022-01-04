@@ -4,7 +4,7 @@
 *  [Tutorial 3 - Use Lxroot to enter the guest](#tutorial-3---use-lxroot-to-enter-the-guest)
 *  [Tutorial 4 - Build Lxroot inside the guest](#tutorial-4---build-lxroot-inside-the-guest)
 *  [Tutorial 5 - Nest a second guest inside the first guest](#tutorial-5---nest-a-second-guest-inside-the-first-guest)
-*  [See also: the `vland` tutorials](#see-also-the-vland-tutorials)
+*  [See also: `vland` tutorials](#see-also-vland-tutorials)
 
 
 ***
@@ -193,7 +193,7 @@ $  cat  ./guest/$HOME/nested_guest/$HOME/nested.txt
 ***
 
 
-###  See also: the `vland` tutorials
+###  See also: `vland` tutorials
 
 * `vland` is a high-level convenience wrapper around Lxroot.
 *  Therefore, you may also wish to read the [`vland` tutorials](/parke/vland/wiki/tutorial).
