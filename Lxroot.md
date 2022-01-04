@@ -8,7 +8,7 @@
 
 ### `vland` - a virtual userland manager
 
-While you can run `lxroot` directly, I instead recommend that you learn to use `vland` first.
+While you can run `lxroot` directly, I recommend that instead you first learn to use `vland`.
 
 [`vland`](https://github.com/parke/vland) is a virtual userland manager.  `vland` is implemented as a convenience wrapper around `lxroot`.  `vland` can automatically download, install, and configure a Linux distribution userland for use with `lxroot`.  Both `vland` and `lxroot` operate without root access.
 
