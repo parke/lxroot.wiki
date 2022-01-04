@@ -22,6 +22,8 @@ $  wget    -O lxroot.zip  https://github.com/parke/lxroot/archive/refs/heads/mas
 $  unzip   lxroot.zip
 $  make    -C lxroot-master  test
 $  export  PATH="$PATH:$PWD/lxroot-master/bin"
+$  which   lxroot
+$  lxroot  --help
 ```
 
 **Commentary**
@@ -29,6 +31,9 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 *  Line 2 unzips the source code.
 *  Line 3 builds and tests the `lxroot` command.
 *  Line 4 adds `lxroot` to your `PATH`.
+*  Line 5 verifies that `lxroot` is in your `PATH`.
+*  Line 6 verifies that `lxroot` can run.
+*  If you wish, you may copy `lxroot` into your `PATH` instead.
 
 
 ***
@@ -45,16 +50,20 @@ $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 **Commands**
 ```
 $  wget    https://dl-cdn.alpinelinux.org/alpine/v3.15/releases/x86_64/alpine-minirootfs-3.15.0-x86_64.tar.gz
-$  tar     xzf  alpine-minirootfs-3.15.0-x86_64.tar.gz
-$  mv      TODO  guest
+$  mkdir   guest
+$  tar     xzf  alpine-minirootfs-3.15.0-x86_64.tar.gz  -C ./guest/
+$  ls      ./guest/
 $  cp      -i  /etc/resolv.conf  ./guest/etc/
 $  mkdir   -p  ./guest/$HOME
 ```
 
 **Commentary**
-*  Line 1 downloads an Alpine minirootfs tarball.
-*  Line 2 extracts the tarball.
-*  Line 3 renames the extracted directory for convenience.
+*  Line 1 downloads an Alpine Linux minirootfs tarball.
+*  Line 2 creates the `./guest` directory that will contain the guest userland.
+*  Line 3 extracts the tarball into the guest directory.
+*  Line 4 shows the contents of the guest directory.
+*  Line 5 copies `/etc/resolv.conf` into the guest directory.
+*  Line 6 makes a home directory in the guest directory.
 
 
 ***
