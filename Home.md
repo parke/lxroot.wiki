@@ -4,11 +4,11 @@
 *  [Use cases](use_cases)
 *  `vland` - a virtual userland manager
    *  [about](/parke/vland/wiki)
-   *  [tutorial](/parke/vland/wiki/tutorial) - installation and usage
+   *  [tutorial](/parke/vland/wiki/tutorial)
    *  [man page](/parke/vland/wiki/man_page)
 *  Lxroot - a lightweight alternative to `chroot` and/or Docker
    *  [about](Lxroot)
-   *  [tutorial](tutorial) - installation and usage
+   *  [tutorial](tutorial)
    *  [man page](man_page)
 *  More information
    *  [host & guest compatibility](compatibility)
