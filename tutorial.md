@@ -98,6 +98,20 @@ $  rm       ./guest/foo
 ```
 
 **Commentary**
+*  Line 1 displays the current working directory on the host.
+*  Line 2 displays the current process uid/gid on the host.
+*  Line 3 displays the contents of `/etc/issue` on the host.
+*  Line 4 displays kernel information on the host.
+*  Line 5 attempts to touch `/foo`.  This is expected to fail.
+*  Line 6 runs `lxroot` to enter the guest.
+*  The `-r` on line 6 tells `lxroot` to simulate uid = 0 (root).
+   *  Line 7 displays the current working directory in the guest.
+   *  Line 8 displays the current (possibly simulated) process uid/gid in the guest.
+   *  Line 9 displays the contents of `/etc/issue` in the guest.
+   *  Line 10 displays information about the kernel in the guest.  The guest is running directly on the host's kernel, so the output of line 10 should be the same as the output of line 4.
+   *  Line 11 attempts to touch 
+
+
 *  Line 4 `lxroot`s into the extracted directory.
 *  On line 4, `-n` grants network access inside the guest.
 *  On line 4  `-r` simulates UID = 0 (i.e. root) inside the guest.
