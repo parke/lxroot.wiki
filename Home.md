@@ -1,6 +1,7 @@
 # Table of contents
 
 *  [News](News)
+*  [Use cases](use_cases)
 *  `vland` - a virtual userland manager
    *  [about](/parke/vland/wiki)
    *  [tutorial](/parke/vland/wiki/tutorial) - installation and usage
