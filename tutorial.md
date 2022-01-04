@@ -142,7 +142,7 @@ $  lxroot   -n   ./guest/
 *  The `-r` option simulates uid = 0 (root) inside the guest.
 *  Line 2 installs basic build tools in the guest.
 *  Line 3 runs an interactive shell inside the guest (without simulating uid = 0).
-*  Lines 4-7 are run inside the guest.
+   *  Lines 4-7 are run inside the guest.
    *  Line 4 downloads the Lxroot source code.
    *  Line 5 extracts the Lxroot source code.
    *  Line 6 builds and tests Lxroot.
@@ -179,8 +179,7 @@ $  cat  ./guest/$HOME/nested_guest/$HOME/nested.txt
 *  Line 1 enters the first guest userland.
    *  Line 2 adds `lxroot` to your `$PATH` inside the first guest.
    *  Line 3 downloads the Apline `minirootfs` tarball.
-   *  Line 4 creates the directory `./nested_guest/` that will contain the 
-   nested guest userland.
+   *  Line 4 creates the directory `./nested_guest/` that will contain the nested guest userland.
    *  Line 5 extracts the tarball into the `./nested_guest/` directory.
    *  Line 6 uses `lxroot` to run an interactive shell in the nested guest.
       *  Line 7 writes `Hello, nested guest!` to the file `nested.txt` inside the nested guest.
