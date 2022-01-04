@@ -20,7 +20,7 @@
 ```
 $  wget    -O lxroot.zip  https://github.com/parke/lxroot/archive/refs/heads/master.zip  
 $  unzip   lxroot.zip
-$  make    -C lxroot-master  test
+$  make    -C lxroot-master  unit
 $  export  PATH="$PATH:$PWD/lxroot-master/bin"
 $  which   lxroot
 $  lxroot  --help
