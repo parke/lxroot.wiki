@@ -4,6 +4,8 @@
 
 `lxroot` allows a non-root user to quickly and easily create a "chroot-style" virtual software environment (via Linux namespaces), and then run one or more programs (a "guest userland") inside that environment.
 
+###  Lxroot and `vland`
+
 While you can run `lxroot` directly, I instead recommend that you learn to use `vland` first.
 
 [`vland`](https://github.com/parke/vland) is a virtual userland manager.  `vland` is implemented as a convenience wrapper around `lxroot`.  `vland` can automatically download, install, and configure a Linux distribution userland for use with `lxroot`.  Both `vland` and `lxroot` operate without root access.
