@@ -1,10 +1,10 @@
 #  Lxroot tutorials
 *  [Tutorial 1 - Install Lxroot](#tutorial-1---install-lxroot)
 *  [Tutorial 2 - Manually create an Alpine Linux guest userland](#tutorial-2---manually-create-an-alpine-linux-guest-userland)
-*  [Tutorial 3 - Use Lxroot to enter the guest](#todo)
-*  [Tutorial 4 - Build Lxroot inside the guest](#todo)
-*  [Tutorial 5 - Nest a second guest inside the first guest](#todo)
-*  [See also: the `vland` tutorials](#todo)
+*  [Tutorial 3 - Use Lxroot to enter the guest](#tutorial-3---use-lxroot-to-enter-the-guest)
+*  [Tutorial 4 - Build Lxroot inside the guest](#tutorial-4---build-lxroot-inside-the-guest)
+*  [Tutorial 5 - Nest a second guest inside the first guest](#tutorial-5---nest-a-second-guest-inside-the-first-guest)
+*  [See also: the `vland` tutorials](#see-also-the-vland-tutorials)
 
 
 ***
@@ -58,8 +58,8 @@ $  mkdir   -p  ./guest/$HOME
 
 **Commentary**
 *  Line 1 downloads an Alpine Linux minirootfs tarball.
-*  Line 2 creates the `./guest` directory that will contain the guest userland.
-*  Line 3 extracts the tarball into the guest directory.
+*  Line 2 creates the `./guest/` directory that will contain the guest userland.
+*  Line 3 extracts the minirootfs tarball into the guest directory.
 *  Line 4 shows the contents of the guest directory.
 *  Line 5 copies `/etc/resolv.conf` into the guest directory.
 *  Line 6 makes a home directory in the guest directory.
