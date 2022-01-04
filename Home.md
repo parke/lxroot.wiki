@@ -10,4 +10,5 @@
    *  [tutorial](/parke/vland/wiki/tutorial)
    *  [man page](/parke/vland/wiki/man_page)
 *  More information
+   *  [host & guest compatibility](compatibility)
    *  [other software virtualization tools](comparison)
