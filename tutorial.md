@@ -176,8 +176,8 @@ $  cat  ./guest/$HOME/nested_guest/$HOME/nested.txt
 ```
 
 **Commentary**
-*  Line 1 enters the guest userland.
-*  Line 2 adds `lxroot` to your `$PATH` inside the guest.
+*  Line 1 enters the first guest userland.
+*  Line 2 adds `lxroot` to your `$PATH` inside the first guest.
 *  Line 3 downloads the Apline `minirootfs` tarball.
 *  Line 4 creates the directory `./nested_guest/` that will contain the nested guest userland.
 *  Line 5 extracts the tarball into the `./nested_guest/` directory.
