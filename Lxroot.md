@@ -1,5 +1,7 @@
 # Lxroot - a software virtualization tool
 
+### About Lxroot
+
 `lxroot` is a lightweight alternative to `chroot`, Docker, and other software virtualization tools.
 
 `lxroot` allows a non-root user to quickly and easily create a "chroot-style" virtual software environment (via Linux namespaces), and then run one or more programs (a "guest userland") inside that environment.
