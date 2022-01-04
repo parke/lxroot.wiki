@@ -10,13 +10,13 @@
 ***
 
 
-### Tutorial 1 - Use `vland` instead of `lxroot`.
+### Tutorial 1 - Use `vland` instead of `lxroot`
 
-(This tutorial is not yet written.)
-
-**Legacy content**
-* `vland` is a high-level convenience wrapper around Lxroot.
-*  Therefore, you may also wish to read the [`vland` tutorial](/parke/vland/wiki/tutorial).
+**Introduction**
+*  While it is possible to use `lxroot` directly, I recommend learning to use `vland` before learning to use `lxroot`.
+*  `vland` is a high-level convenience wrapper around Lxroot.
+*  To learn about `vland` (as I recommend), please see the [`vland` tutorial](/parke/vland/wiki/tutorial).
+*  To learn about `lxroot`, please scroll down to tutorial 2.
 
 
 ***
