@@ -177,16 +177,17 @@ $  cat  ./guest/$HOME/nested_guest/$HOME/nested.txt
 
 **Commentary**
 *  Line 1 enters the first guest userland.
-*  Line 2 adds `lxroot` to your `$PATH` inside the first guest.
-*  Line 3 downloads the Apline `minirootfs` tarball.
-*  Line 4 creates the directory `./nested_guest/` that will contain the nested guest userland.
-*  Line 5 extracts the tarball into the `./nested_guest/` directory.
-*  Line 6 uses `lxroot` to run an interactive shell in the nested guest.
-*  Line 7 writes `Hello, nested guest!` to the file `nested.txt` inside the nested guest.
-*  Line 8 displays the contents of the `nested.txt` file inside the nested guest.
-*  Line 9 exits the nested guest.
-*  Line 10 displays the contents of the `nested.txt` file from the first guest.
-*  Line 11 exits the first guest.
+   *  Line 2 adds `lxroot` to your `$PATH` inside the first guest.
+   *  Line 3 downloads the Apline `minirootfs` tarball.
+   *  Line 4 creates the directory `./nested_guest/` that will contain the 
+   nested guest userland.
+   *  Line 5 extracts the tarball into the `./nested_guest/` directory.
+   *  Line 6 uses `lxroot` to run an interactive shell in the nested guest.
+      *  Line 7 writes `Hello, nested guest!` to the file `nested.txt` inside the nested guest.
+      *  Line 8 displays the contents of the `nested.txt` file inside the nested guest.
+      *  Line 9 exits the nested guest.
+   *  Line 10 displays the contents of the `nested.txt` file from the first guest.
+   *  Line 11 exits the first guest.
 *  Line 12 displays the contents of the `nested.txt` file from the host.
 
 
