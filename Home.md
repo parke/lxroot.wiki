@@ -1,4 +1,4 @@
-### Table of contents
+# Table of contents
 
 * [News](News)
 * Lxroot - a lightweight alternative to `chroot` and/or Docker
