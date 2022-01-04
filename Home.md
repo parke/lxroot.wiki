@@ -1,9 +1,9 @@
 # Table of contents
 
 *  [News](News)
-*  [Use cases](use_cases)
 *  `vland`
    *  [about](/parke/vland/wiki) - `vland` is a virtual userland manager
+   *  [use cases](use_cases)
    *  [tutorial](/parke/vland/wiki/tutorial) - installation and usage
    *  [man page](/parke/vland/wiki/man_page)
 *  `lxroot`
