@@ -181,6 +181,7 @@ $  lxroot    -n  ./guest/
   $  wget    https://dl-cdn.alpinelinux.org/alpine/v3.15/releases/x86_64/alpine-minirootfs-3.15.0-x86_64.tar.gz
   $  mkdir   nested_guest
   $  tar     xzf  alpine-minirootfs-3.15.0-x86_64.tar.gz  -C ./nested_guest/
+  $  mkdir   -p  ./nested_guest/$HOME
   $  lxroot  -n  ./nested_guest/
     $  echo  'Hello, nested_guest!' > nested.txt
     $  cat   nested.txt
@@ -196,13 +197,14 @@ $  cat       ./guest/$HOME/nested_guest/$HOME/nested.txt
    *  Line 3 downloads the Apline `minirootfs` tarball.
    *  Line 4 creates the directory `./nested_guest/` that will contain the nested guest userland.
    *  Line 5 extracts the tarball into the `./nested_guest/` directory.
-   *  Line 6 uses `lxroot` to run an interactive shell in the nested guest.
-      *  Line 7 writes `Hello, nested guest!` to the file `nested.txt` inside the nested guest.
-      *  Line 8 displays the contents of the `nested.txt` file inside the nested guest.
-      *  Line 9 exits the nested guest.
-   *  Line 10 displays the contents of the `nested.txt` file from the first guest.
-   *  Line 11 exits the first guest.
-*  Line 12 displays the contents of the `nested.txt` file from the host.
+   *  Line 6 makes a `$HOME` directory in the nested guest.
+   *  Line 7 uses `lxroot` to run an interactive shell in the nested guest.
+      *  Line 8 writes `Hello, nested guest!` to the file `nested.txt` inside the nested guest.
+      *  Line 9 displays the contents of the `nested.txt` file inside the nested guest.
+      *  Line 10 exits the nested guest.
+   *  Line 11 displays the contents of the `nested.txt` file from the first guest.
+   *  Line 12 exits the first guest.
+*  Line 13 displays the contents of the `nested.txt` file from the host.
 
 
 ***
