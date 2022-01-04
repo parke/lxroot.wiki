@@ -4,7 +4,7 @@
 * Lxroot - a lightweight alternative to `chroot` and/or Docker
   * [about](Lxroot)
   * [tutorial](tutorial)
-  * [man page](manpage)
+  * [man page](man_page)
 * `vland` - a virtual userland manager & convenience wrapper around Lxroot
   * [about](/parke/vland/wiki)
   * [tutorial](/parke/vland/wiki/tutorial)
