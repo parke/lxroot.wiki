@@ -155,9 +155,9 @@ $  lxroot   -n   ./guest/
 ###  Tutorial 5 - Nest a second guest inside the first guest
 
 **Introduction**
-*  Tutorial 5 continues from the end of tutorial 5.
+*  Tutorial 5 continues from the end of tutorial 4.
 *  Tutorial 5 nests a second guest inside the first guest.
-*  Inside the nested guest, we will create the file `hello.txt`.
+*  Inside the nested guest, we will create the file `nested.txt`.
 
 **Commands**
 ```
@@ -167,26 +167,27 @@ $  lxroot    -n  ./guest/
   $  mkdir   nested_guest
   $  tar     xzf  alpine-minirootfs-3.15.0-x86_64.tar.gz  -C ./nested_guest/
   $  lxroot  -n  ./nested_guest/
-    $  echo 'Hello, nested_guest!' > hello.txt
+    $  echo  'Hello, nested_guest!' > nested.txt
+    $  cat   nested.txt
     $  exit
-  $  cat  ./nested_guest/$HOME/hello.txt
+  $  cat  ./nested_guest/$HOME/nested.txt
   $  exit
-$  cat  ./guest/$HOME/nested_guest/$HOME/hello.txt
+$  cat  ./guest/$HOME/nested_guest/$HOME/nested.txt
 ```
 
 **Commentary**
-*  Line 1 shows the process uid/gid on the host.
-*  Line 2 enters the guest userland.
-*  Line 3 adds `lxroot` to your `PATH` inside the guest.
-*  Line 4 downloads the Apline `minirootfs` tarball.
-*  Line 5 extracts the tarball.
-*  Line 6 renames the extracted directory to `nested_guest` for convenience.
-*  Line 7 shows the process uid/gid in the guest.
-*  Line 8 runs an interactive shell in the nested guest.
-*  Line 9 shows the process uid/gid in the nested guest.
-*  Line 10 runs `apk update` in the nested guest.
-*  Line 11 exits the nested guest.
-*  Line 12 exits the guest.
+*  Line 1 enters the guest userland.
+*  Line 2 adds `lxroot` to your `$PATH` inside the guest.
+*  Line 3 downloads the Apline `minirootfs` tarball.
+*  Line 4 creates the directory `./nested_guest/` that will contain the nested guest userland.
+*  Line 5 extracts the tarball into the `./nested_guest/` directory.
+*  Line 6 uses `lxroot` to run an interactive shell in the nested guest.
+*  Line 7 writes `Hello, nested guest!` to the file `nested.txt` inside the nested guest.
+*  Line 8 displays the contents of the `nested.txt` file inside the nested guest.
+*  Line 9 exits the nested guest.
+*  Line 10 displays the contents of the `nested.txt` file from the first guest.
+*  Line 11 exits the first guest.
+*  Line 12 displays the contents of the `nested.txt` file from the host.
 
 
 ***
