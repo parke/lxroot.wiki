@@ -15,6 +15,6 @@ While you can run `lxroot` directly, I recommend learning `vland` first.
 ### Learn more:
 
   *  [use cases](https://github.com/parke/lxroot/wiki/use_cases)
-  * `vland` [tutorial](https://github.com/parke/vland/wiki/tutorial) and [man page](https://github.com/parke/vland/wiki/man_page)
-  * `lxroot` [tutorial](https://github.com/parke/lxroot/wiki/tutorial) and [man page](https://github.com/parke/lxroot/wiki/man_page)
+  * `vland` [installation](https://github.com/parke/vland/wiki/tutorial), [tutorial](https://github.com/parke/vland/wiki/tutorial) and [man page](https://github.com/parke/vland/wiki/man_page)
+  * `lxroot` [installation](https://github.com/parke/lxroot/wiki/tutorial), [tutorial](https://github.com/parke/lxroot/wiki/tutorial) and [man page](https://github.com/parke/lxroot/wiki/man_page)
   * `lxroot` [wiki](https://github.com/parke/lxroot/wiki)
