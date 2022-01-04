@@ -10,4 +10,4 @@
    *  [tutorial](/parke/vland/wiki/tutorial)
    *  [man page](/parke/vland/wiki/man_page)
 *  More information
-   *  [other virtualization tools](comparison)
+   *  [other software virtualization tools](comparison)
