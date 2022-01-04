@@ -1,19 +1,32 @@
 #  Lxroot tutorials
-*  [Tutorial 1 - Install Lxroot](#tutorial-1---install-lxroot)
-*  [Tutorial 2 - Manually create an Alpine Linux guest userland](#tutorial-2---manually-create-an-alpine-linux-guest-userland)
-*  [Tutorial 3 - Use Lxroot to enter the guest](#tutorial-3---use-lxroot-to-enter-the-guest)
-*  [Tutorial 4 - Build Lxroot inside the guest](#tutorial-4---build-lxroot-inside-the-guest)
-*  [Tutorial 5 - Nest a second guest inside the first guest](#tutorial-5---nest-a-second-guest-inside-the-first-guest)
-*  [See also: `vland` tutorial](#see-also-vland-tutorial)
+*  [Tutorial 1 - Use `vland` instead of `lxroot`.]
+*  [Tutorial 2 - Install Lxroot](#tutorial-2---install-lxroot)
+*  [Tutorial 3 - Manually create an Alpine Linux guest userland](#tutorial-3---manually-create-an-alpine-linux-guest-userland)
+*  [Tutorial 4 - Use Lxroot to enter the guest](#tutorial-4---use-lxroot-to-enter-the-guest)
+*  [Tutorial 5 - Build Lxroot inside the guest](#tutorial-5---build-lxroot-inside-the-guest)
+*  [Tutorial 6 - Nest a second guest inside the first guest](#tutorial-6---nest-a-second-guest-inside-the-first-guest)
 
 
 ***
 
 
-### Tutorial 1 - Install Lxroot
+### Tutorial 1 - Use `vland` instead of `lxroot`.
+
+(This tutorial is not yet written.)
+
+**Legacy content**
+* `vland` is a high-level convenience wrapper around Lxroot.
+*  Therefore, you may also wish to read the [`vland` tutorial](/parke/vland/wiki/tutorial).
+
+
+***
+
+
+### Tutorial 2 - Install Lxroot
+
 
 **Introduction**
-*  In Tutorial 1, we install Lxroot by running the below commands.
+*  In Tutorial 2, we will install Lxroot by running the below commands.
 *  Root access is not required.
 
 **Commands**
@@ -38,13 +51,13 @@ $  lxroot  --help
 ***
 
 
-### Tutorial 2 - Manually create an Alpine Linux guest userland
+### Tutorial 3 - Manually create an Alpine Linux guest userland
 
 **Introduction**
-*  Tutorial 2 continues from the end of tutorial 1.
-*  In tutorial 2, we manually create an Alpine Linux guest userland.
+*  Tutorial 3 continues from the end of tutorial 2.
+*  In tutorial 3, we manually create an Alpine Linux guest userland.
 *  A guest userland is simply a directory that contains the userland's files.
-*  Tutorial 2 assumes your machine is `x86_64`.  (If not, adjust accordingly.)
+*  Tutorial 3 assumes your machine is `x86_64`.  (If not, adjust accordingly.)
 
 **Commands**
 ```
@@ -68,10 +81,10 @@ $  mkdir   -p  ./guest/$HOME
 ***
 
 
-###  Tutorial 3 - Use Lxroot to enter the guest
+###  Tutorial 4 - Use Lxroot to enter the guest
 
 **Introduction**
-*  Tutorial 3 continues from the end of tutorial 2.
+*  Tutorial 4 continues from the end of tutorial 3.
 *  First, we run some basic commands that display information about host environment.
 *  Then, we use the `lxroot` command to enter the guest.
 *  Then, we run some basic commands in the guest that display information about the guest environment.
@@ -121,10 +134,10 @@ $  rm       ./guest/hello.txt
 ***
 
 
-###  Tutorial 4 - Build Lxroot inside the guest
+###  Tutorial 5 - Build Lxroot inside the guest
 
 **Introduction**
-*  Tutorial 4 continues from the end of tutorial 3.
+*  Tutorial 5 continues from the end of tutorial 4.
 
 **Commands**
 ```
@@ -153,11 +166,11 @@ $  lxroot   -n   ./guest/
 ***
 
 
-###  Tutorial 5 - Nest a second guest inside the first guest
+###  Tutorial 6 - Nest a second guest inside the first guest
 
 **Introduction**
-*  Tutorial 5 continues from the end of tutorial 4.
-*  Tutorial 5 nests a second guest inside the first guest.
+*  Tutorial 6 continues from the end of tutorial 5.
+*  Tutorial 6 nests a second guest inside the first guest.
 *  Inside the nested guest, we will create the file `nested.txt`.
 
 **Commands**
@@ -192,9 +205,3 @@ $  cat       ./guest/$HOME/nested_guest/$HOME/nested.txt
 
 
 ***
-
-
-###  See also: `vland` tutorial
-
-* `vland` is a high-level convenience wrapper around Lxroot.
-*  Therefore, you may also wish to read the [`vland` tutorial](/parke/vland/wiki/tutorial).
