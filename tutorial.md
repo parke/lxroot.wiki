@@ -142,7 +142,7 @@ $  rm       ./guest/hello.txt
 **Commands**
 ```
 $  lxroot   -nr  ./guest/  --  apk  update
-$  lxroot   -nr  ./guest/  --  apk  add  build-base
+$  lxroot   -nr  ./guest/  --  apk  add  build-base  bash
 $  lxroot   -n   ./guest/
   $  wget   -O lxroot.zip  https://github.com/parke/lxroot/archive/refs/heads/master.zip  
   $  unzip  lxroot.zip
@@ -155,6 +155,7 @@ $  lxroot   -n   ./guest/
 *  The `-n` option grants network access inside the guest.
 *  The `-r` option simulates uid = 0 (root) inside the guest.
 *  Line 2 installs basic build tools in the guest.
+*  Lxroot's unit tests are written in Bash.  Lxroot itself does not depend on Bash.
 *  Line 3 runs an interactive shell inside the guest (without simulating uid = 0).
    *  Lines 4-7 are run inside the guest.
    *  Line 4 downloads the Lxroot source code.
