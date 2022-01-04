@@ -7,7 +7,7 @@ For reference, here is a partial list of some other software virtualization tool
 |  `chroot`              |  C         |  370 (plus various includes)  |  gnulib, other parts of coreutils  |               |
 |  `unshare`             |  C         |  620 (plus various includes)  |  other parts of util-linux?        |               |
 |  **Lxroot**            |  **C++**   |  **1,400**                    |  **standard libraries only**       |  **169 kB**   |
-|  **vland**             |  **Shell** |  **1,200 + Lxroot**           |  **Dash + Lxroot**                 |               |
+|  **vland**             |  **Shell** |  **1,200 + Lxroot**           |  **Dash or Busybox + Lxroot**      |               |
 |  bubblewrap (Flatpak)  |  C         |  4,200                        |  standard libraries only?          |               |
 |  Bubblejail            |  Python    |  2,700 + bubblewrap           |  Python + bubblewrap (and more?)   |               |
 |  PRoot                 |  C         |  21,000                       |  libarchive, libtalloc, uthash(?)  |  1,046 kB     |
