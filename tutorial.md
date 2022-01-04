@@ -106,6 +106,7 @@ $  rm       ./guest/foo
 *  Line 5 attempts to touch `/foo`.  This is expected to fail.
 *  Line 6 runs `lxroot` to enter the guest.
 *  The `-r` on line 6 tells `lxroot` to simulate uid = 0 (root).
+   *  Lines 7-13 (the indented lines) are run inside the guest.
    *  Line 7 (`pwd`) displays the current working directory in the guest.
    *  Line 8 (`id`) displays the current (possibly simulated) process uid/gid in the guest.
    *  Line 9 displays the contents of `/etc/issue` in the guest.
