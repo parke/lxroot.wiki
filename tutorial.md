@@ -170,9 +170,9 @@ $  lxroot    -n  ./guest/
     $  echo  'Hello, nested_guest!' > nested.txt
     $  cat   nested.txt
     $  exit
-  $  cat  ./nested_guest/$HOME/nested.txt
+  $  cat     ./nested_guest/$HOME/nested.txt
   $  exit
-$  cat  ./guest/$HOME/nested_guest/$HOME/nested.txt
+$  cat       ./guest/$HOME/nested_guest/$HOME/nested.txt
 ```
 
 **Commentary**
