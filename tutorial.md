@@ -72,9 +72,10 @@ $  mkdir   -p  ./guest/$HOME
 
 **Introduction**
 *  Tutorial 3 continues from the end of tutorial 2.
-*  First, we run some basic commands to explore the host environment.
+*  First, we run some basic commands that display information about host environment.
 *  Then, we use the `lxroot` command to enter the guest.
-*  Then, we run some basic commands to explore and modify the guest.
+*  Then, we run some basic commands that dissplay information about the guest environment.
+*  Then, we create the file `/foo` in the guest environment.
 *  Then, we exit the guest.
 *  Finally, we modify the guest userland from the host.
 
@@ -90,8 +91,8 @@ $  lxroot   -r  ./guest/
   #  id
   #  cat    /etc/issue
   #  uname  -a
-  #  touch  /foo
   #  ps     aux
+  #  touch  /foo
   #  exit
 $  ls       -l  ./guest/foo
 $  rm       ./guest/foo
@@ -109,11 +110,11 @@ $  rm       ./guest/foo
    *  Line 8 (`id`) displays the current (possibly simulated) process uid/gid in the guest.
    *  Line 9 displays the contents of `/etc/issue` in the guest.
    *  Line 10 (`uname -a`) displays information about the kernel in the guest.  The guest is running directly on the host's kernel, so the output of line 10 should be the same as the output of line 4.
-   *  Line 11 (`touch /foo`) attempts to create or modify the file `/foo` in the guest.
-   *  Line 12 (`ps aux`) displays all the processes running in the guest.  Specifically, these processes are running in the guest's process namespace.
+   *  Line 11 (`ps aux`) displays all the processes running in the guest.  Specifically, these processes are running in the guest's process namespace.
+   *  Line 12 (`touch /foo`) attempts to create or modify the file `/foo` in the guest.
    *  Line 13 (`exit`) exits the interactive shell that is running in the guest.
-*  Line 14 runs `ls -l ./guest/foo` on the host.  This will display the file that was created on line 11.
-*  Line 15 (`rm ./guest/foo`) will remove the file that was created on line 11 (`touch /foo`).
+*  Line 14 runs `ls -l ./guest/foo` on the host.  This will display the file that was created on line 12.
+*  Line 15 (`rm ./guest/foo`) will remove the file that was created on line 12 (`touch /foo`).
  
 
 ***
