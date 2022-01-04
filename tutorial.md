@@ -72,8 +72,11 @@ $  mkdir   -p  ./guest/$HOME
 
 **Introduction**
 *  Tutorial 3 continues from the end of tutorial 2.
-*  In tutorial 3, we use the `lxroot` command to run an interactive shell inside the guest.
-*  We then run some basic commands to explore and modify the guest.
+*  First, we run some basic commands to explore the host environment.
+*  Then, we use the `lxroot` command to enter the guest.
+*  Then, we run some basic commands to explore and modify the guest.
+*  Then, we exit the guest.
+*  Finally, we modify the guest userland from the host.
 
 **Commands**
 ```
