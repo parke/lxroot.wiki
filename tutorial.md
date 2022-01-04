@@ -98,28 +98,23 @@ $  rm       ./guest/foo
 ```
 
 **Commentary**
-*  Line 1 displays the current working directory on the host.
-*  Line 2 displays the current process uid/gid on the host.
-*  Line 3 displays the contents of `/etc/issue` on the host.
+*  Line 1 (`pwd`) displays the current working directory on the host.
+*  Line 2 (`id`) displays the current process uid/gid on the host.
+*  Line 3 (`cat /etc/issue`) displays the contents of `/etc/issue` on the host.
 *  Line 4 displays kernel information on the host.
 *  Line 5 attempts to touch `/foo`.  This is expected to fail.
 *  Line 6 runs `lxroot` to enter the guest.
 *  The `-r` on line 6 tells `lxroot` to simulate uid = 0 (root).
-   *  Line 7 displays the current working directory in the guest.
-   *  Line 8 displays the current (possibly simulated) process uid/gid in the guest.
+   *  Line 7 (`pwd`) displays the current working directory in the guest.
+   *  Line 8 (`id`) displays the current (possibly simulated) process uid/gid in the guest.
    *  Line 9 displays the contents of `/etc/issue` in the guest.
-   *  Line 10 displays information about the kernel in the guest.  The guest is running directly on the host's kernel, so the output of line 10 should be the same as the output of line 4.
-   *  Line 11 attempts to touch 
-
-
-*  Line 4 `lxroot`s into the extracted directory.
-*  On line 4, `-n` grants network access inside the guest.
-*  On line 4  `-r` simulates UID = 0 (i.e. root) inside the guest.
-*  On line 4, `-n` and `-r` could be combined into `-nr`.
-*  Lines 5-9 (the indented lines) are run inside the guest userland.
-*  Line 9 exits the guest userland.
-*  Lines 10-11 are run on the host.
-
+   *  Line 10 (`uname -a`) displays information about the kernel in the guest.  The guest is running directly on the host's kernel, so the output of line 10 should be the same as the output of line 4.
+   *  Line 11 (`touch /foo`) attempts to create or modify the file `/foo` in the guest.
+   *  Line 12 (`ps aux`) displays all the processes running in the guest.  Specifically, these processes are running in the guest's process namespace.
+   *  Line 13 (`exit`) exits the interactive shell that is running in the guest.
+*  Line 14 runs `ls -l ./guest/foo` on the host.  This will display the file that was created on line 11.
+*  Line 15 (`rm ./guest/foo`) will remove the file that was created on line 11 (`touch /foo`).
+ 
 
 ***
 
