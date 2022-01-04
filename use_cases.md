@@ -1,6 +1,6 @@
 # Use cases
 
-With `vland` and/or Lxroot a non-root user can...
+With `vland` and/or `lxroot` a non-root user can...
 
 -  simultaneously run multiple, different guest userlands on a single Linux host
 -  run, for example, an Arch Linux userland on an Ubuntu Linux host 
