@@ -8,7 +8,8 @@ While you can run `lxroot` directly, I instead recommend that you learn to use `
 
 [`vland`](https://github.com/parke/vland) is a virtual userland manager.  `vland` is implemented as a convenience wrapper around `lxroot`.  `vland` can automatically download, install, and configure a Linux distribution userland for use with `lxroot`.  Both `vland` and `lxroot` operate without root access.
 
-Learn more:
+### Learn more:
+
   *  [use cases](https://github.com/parke/lxroot/wiki/use_cases)
   * `vland` [tutorial](https://github.com/parke/vland/wiki/tutorial) and [man page](https://github.com/parke/vland/wiki/man_page)
   * `lxroot` [tutorial](https://github.com/parke/lxroot/wiki/tutorial) and [man page](https://github.com/parke/lxroot/wiki/man_page)
