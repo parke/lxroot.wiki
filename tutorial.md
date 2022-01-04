@@ -30,10 +30,9 @@ $  lxroot  --help
 *  Line 1 downloads the Lxroot source code as a zipfile.
 *  Line 2 unzips the source code.
 *  Line 3 builds and tests the `lxroot` command.
-*  Line 4 adds `lxroot` to your `PATH`.
-*  Line 5 verifies that `lxroot` is in your `PATH`.
+*  Line 4 adds `lxroot` to your `$PATH`.  (Alternatively, you may simply copy `lxroot` into your `$PATH`.)
+*  Line 5 verifies that `lxroot` is in your `$PATH`.
 *  Line 6 verifies that `lxroot` can run.
-*  If you wish, you may copy `lxroot` into your `PATH` instead.
 
 
 ***
