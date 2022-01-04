@@ -14,11 +14,11 @@ While you can run `lxroot` directly, I recommend learning `vland` first.
 
 ### Learn more:
 
-*  [use cases](https://github.com/parke/lxroot/wiki/use_cases)
-*  [wiki](https://github.com/parke/lxroot/wiki)
 *  `vland`
+   *  [use cases](https://github.com/parke/lxroot/wiki/use_cases)
    *  [tutorial](https://github.com/parke/vland/wiki/tutorial) - installation and usage
    *  [man page](https://github.com/parke/vland/wiki/man_page)
+   *  [wiki](https://github.com/parke/lxroot/wiki)
 * `lxroot`
    *  [tutorial](https://github.com/parke/lxroot/wiki/tutorial) - installation and usage
    *  [man page](https://github.com/parke/lxroot/wiki/man_page)
