@@ -10,7 +10,7 @@ Welcome to the Lxroot wiki.  The wiki is currently **undergoing heavy developmen
   * [About](Lxroot)
   * [Tutorial](tutorial)
   * [man page](manpage)
-* `vland` - a virtual userland manager
+* `vland` - a virtual userland manager; a convenience wrapper around Lxroot
   * [About](/parke/vland/wiki)
   * [Tutorial](/parke/vland/wiki/tutorial)
   * [man page](/parke/vland/wiki/man_page)
