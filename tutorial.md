@@ -74,10 +74,10 @@ $  mkdir   -p  ./guest/$HOME
 *  Tutorial 3 continues from the end of tutorial 2.
 *  First, we run some basic commands that display information about host environment.
 *  Then, we use the `lxroot` command to enter the guest.
-*  Then, we run some basic commands that dissplay information about the guest environment.
+*  Then, we run some basic commands in the guest that display information about the guest environment.
 *  Then, we create the file `/foo` in the guest environment.
 *  Then, we exit the guest.
-*  Finally, we modify the guest userland from the host.
+*  Finally, we remove the `./guest/foo` file from the host environment.
 
 **Commands**
 ```
@@ -130,25 +130,23 @@ $  rm       ./guest/foo
 $  lxroot   -nr  ./guest/  --  apk  update
 $  lxroot   -nr  ./guest/  --  apk  add  build-base
 $  lxroot   -n   ./guest/
-  $  pwd
-  $  id
   $  wget   -O lxroot.zip  https://github.com/parke/lxroot/archive/refs/heads/master.zip  
   $  unzip  lxroot.zip
-  $  make   -C lxroot-master  test
-  #  exit
+  $  make   -C lxroot-master  unit
+  $  exit
 ```
 
 **Commentary**
 *  Line 1 runs `apk update` inside the guest as simulated root.
-*  Line 2 runs `apk add build-base` inside the guest as simulated root.
-*  Line 3 runs an interactive shell inside the guest.
-*  Lines 4-9 are run inside the guest.
-   *  Line 4 displays the current working directory.
-   *  Line 5 displays the process UID.
-   *  Line 6 downloads the Lxroot source code.
-   *  Line 7 extracts the Lxroot source code.
-   *  Line 8 builds and tests Lxroot.
-   *  Line 9 exits the guest.
+*  The `-n` option grants network access inside the guest.
+*  The `-r` option simulates uid = 0 (root) inside the guest.
+*  Line 2 installs basic build tools in the guest.
+*  Line 3 runs an interactive shell inside the guest (without simulating uid = 0).
+*  Lines 4-7 are run inside the guest.
+   *  Line 4 downloads the Lxroot source code.
+   *  Line 5 extracts the Lxroot source code.
+   *  Line 6 builds and tests Lxroot.
+   *  Line 7 exits the guest.
 
 
 ***
@@ -159,21 +157,21 @@ $  lxroot   -n   ./guest/
 **Introduction**
 *  Tutorial 5 continues from the end of tutorial 5.
 *  Tutorial 5 nests a second guest inside the first guest.
+*  Inside the nested guest, we will create the file `hello.txt`.
 
 **Commands**
 ```
-$  id
 $  lxroot    -n  ./guest/
   $  export  PATH="$PATH:$PWD/lxroot-master/bin"
   $  wget    https://dl-cdn.alpinelinux.org/alpine/v3.15/releases/x86_64/alpine-minirootfs-3.15.0-x86_64.tar.gz
-  $  tar     xzf  alpine-minirootfs-3.15.0-x86_64.tar.gz
-  $  mv      TODO  nested_guest
-  $  id
-  $  lxroot  -nr  ./nested_guest/
-    #  id
-    #  apk   update
-    #  exit
+  $  mkdir   nested_guest
+  $  tar     xzf  alpine-minirootfs-3.15.0-x86_64.tar.gz  -C ./nested_guest/
+  $  lxroot  -n  ./nested_guest/
+    $  echo 'Hello, nested_guest!' > hello.txt
+    $  exit
+  $  cat  ./nested_guest/$HOME/hello.txt
   $  exit
+$  cat  ./guest/$HOME/nested_guest/$HOME/hello.txt
 ```
 
 **Commentary**
