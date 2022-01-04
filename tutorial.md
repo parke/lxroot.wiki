@@ -75,9 +75,9 @@ $  mkdir   -p  ./guest/$HOME
 *  First, we run some basic commands that display information about host environment.
 *  Then, we use the `lxroot` command to enter the guest.
 *  Then, we run some basic commands in the guest that display information about the guest environment.
-*  Then, we create the file `/foo` in the guest environment.
+*  Then, we write the file `/hello.txt` in the guest environment.
 *  Then, we exit the guest.
-*  Finally, we remove the `./guest/foo` file from the host environment.
+*  Finally, we remove the file `./guest/hello.txt` from the host environment.
 
 **Commands**
 ```
