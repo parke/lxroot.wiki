@@ -85,17 +85,17 @@ $  pwd
 $  id
 $  cat      /etc/issue
 $  uname    -a
-$  touch    /foo
+$  echo     'Hello, /hello.txt!'  >  /hello.txt
 $  lxroot   -r  ./guest/
   #  pwd
   #  id
   #  cat    /etc/issue
   #  uname  -a
   #  ps     aux
-  #  touch  /foo
+  #  echo   'Hello, /hello.txt!'  >  /hello.txt
   #  exit
-$  ls       -l  ./guest/foo
-$  rm       ./guest/foo
+$  cat      ./guest/hello.txt
+$  rm       ./guest/hello.txt
 ```
 
 **Commentary**
@@ -103,7 +103,7 @@ $  rm       ./guest/foo
 *  Line 2 (`id`) displays the current process uid/gid on the host.
 *  Line 3 (`cat /etc/issue`) displays the contents of `/etc/issue` on the host.
 *  Line 4 displays kernel information on the host.
-*  Line 5 attempts to touch `/foo`.  This is expected to fail.
+*  Line 5 attempts to write the file `/hello.txt`.  This is expected to fail.
 *  Line 6 runs `lxroot` to enter the guest.
 *  The `-r` on line 6 tells `lxroot` to simulate uid = 0 (root).
    *  Lines 7-13 (the indented lines) are run inside the guest.
@@ -112,10 +112,10 @@ $  rm       ./guest/foo
    *  Line 9 displays the contents of `/etc/issue` in the guest.
    *  Line 10 (`uname -a`) displays information about the kernel in the guest.  The guest is running directly on the host's kernel, so the output of line 10 should be the same as the output of line 4.
    *  Line 11 (`ps aux`) displays all the processes running in the guest.  Specifically, these processes are running in the guest's process namespace.
-   *  Line 12 (`touch /foo`) attempts to create or modify the file `/foo` in the guest.
+   *  Line 12 writes the file `/hello.txt` in the guest.
    *  Line 13 (`exit`) exits the interactive shell that is running in the guest.
-*  Line 14 runs `ls -l ./guest/foo` on the host.  This will display the file that was created on line 12.
-*  Line 15 (`rm ./guest/foo`) will remove the file that was created on line 12 (`touch /foo`).
+*  Line 14 runs `cat ./guest/hello.txt` on the host.
+*  Line 15 removes the file `./guest/hello.txt` on the host.
  
 
 ***
