@@ -12,5 +12,4 @@
    *  [man page](man_page)
    *  [limitations](limitations)
 *  More information
-   *  [host & guest compatibility](compatibility)
    *  [other software virtualization tools](comparison)
