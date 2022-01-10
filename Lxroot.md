@@ -31,9 +31,9 @@ The below table summarizes the Linux distributions that I have used as guests wi
 |  Ubuntu  |  work in progress              |  work in progress       |  unknown              |
 |  Void    |  yes                           |  probably yes?          |  maybe??              |
 
-Other Linux distributions may also work inside `lxroot`.
+Other Linux distributions may also work inside `lxroot`.  (Some level of custom shimming may be required.)
 
-`lxroot` gives non-root users access to very lightweight and efficient virtualization.  Due to its lightweight nature, `lxroot` has [more limitations](https://github.com/parke/lxroot/wiki/limitations) than heavyweight virtualization tools.  These limitations may or may not affect your particular use case.
+Due to `lxroot`'s safety, simplicity, efficiency, and ability to run without root access, `lxroot` has [some limitations](https://github.com/parke/lxroot/wiki/limitations) that may not be present in more heavyweight virtualization tools.  These limitations may or may not affect your particular use case.
 
 
 ### Learn more
