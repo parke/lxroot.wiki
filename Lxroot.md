@@ -7,6 +7,8 @@
 
 `lxroot` allows a non-root user to quickly and easily create a "chroot-style" virtual software environment (via Linux namespaces), and then run one or more programs (a "guest userland") inside that environment.
 
+`lxroot` has many different [use cases](https://github.com/parke/lxroot/wiki/use_cases).
+
 
 ### Videos
 
@@ -24,12 +26,12 @@ While you can run `lxroot` directly, I recommend learning `vland` first.
 
 The below table summarizes the Linux distributions that I have used as guests with `vland` and `lxroot`.  
 
-|  Distro  |  Can install root filesystem?  |  Can install packages?  |  Can build packages?  |
-|  :--     |  :-:                           |  :-:                    |  :-:                  |
-|  Alpine  |  yes                           |  yes                    |  yes                  |
-|  Arch    |  yes                           |  yes                    |  yes                  |
-|  Ubuntu  |  work in progress              |  work in progress       |  unknown              |
-|  Void    |  yes                           |  probably yes?          |  maybe??              |
+|  Guest distro  |  Can install as guest?  |  Can install packages?  |  Can build packages?  |
+|  :--           |  :-:                    |  :-:                    |  :-:                  |
+|  Alpine        |  yes                    |  yes                    |  yes                  |
+|  Arch          |  yes                    |  yes                    |  yes                  |
+|  Ubuntu        |  work in progress       |  work in progress       |  unknown              |
+|  Void          |  yes                    |  yes                    |  maybe??              |
 
 Other Linux distributions may also work inside `lxroot`.  (Some level of custom shimming may be required.)
 
