@@ -27,6 +27,7 @@
 -  Limitations
    -  `root`-access is not available to a process running inside the unprivileged namespace.
    -  The `suid` and `guid` bits are ignored.  Consequently: (a) privileged escalation is impossible, and (b) all processes run with the same non-root `uid` and `gid`.
+      -  Aside:  Two different users may both `lxroot` into the same directory.  In this case, two different virtual environments are created that happen to share the same directories and files.  This can be useful.  But at the kernel level, two distinct namespaces are created.
    -  Secondary group IDs (also called "supplementary group IDs") may be (are?) ignored (or frozen?).  I'm not sure of the exact details.  Suffice to say, secondary group IDs may work differently, or may not work at all, inside an unprivileged namespace.
    -  A process inside an unprivileged namespace will be limited to actions that can be performed by the non-root user that ran `lxroot`.
    -  Very old Linux kernels lack unprivileged namespaces.
