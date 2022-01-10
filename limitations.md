@@ -63,7 +63,14 @@ The failure of `sudo` inside an unprivileged namespace is a direct consequence t
 
 ```
 #! /bin/sh
-/usr/bin/uname  -r  "$@"
+/usr/bin/unshare  -r  "$@"
+```
+
+I guess alternatively, you could use:
+
+```
+#! /bin/sh
+proot  -R /  "$@"
 ```
 
 There may be other workarounds beyond the above.  It is also possible that there is no easy `lxroot`-based workaround for your particular situation.
