@@ -13,3 +13,4 @@
    *  [limitations](limitations)
 *  More information
    *  [other software virtualization tools](comparison)
+   *  [X display sharing](xorg)
