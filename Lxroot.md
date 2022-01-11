@@ -35,7 +35,7 @@ The below table summarizes the Linux distributions that I have used as guests wi
 
 Other Linux distributions may also work inside `lxroot`.  (Some level of custom shimming may be required.)
 
-Due to `lxroot`'s safety, simplicity, efficiency, and ability to run without root access, `lxroot` has [some limitations](https://github.com/parke/lxroot/wiki/limitations) that may not be present in more heavyweight virtualization tools.  These limitations may or may not affect your particular use case.
+Due to `lxroot`'s safety, simplicity, efficiency, and ability to run without root access, `lxroot` has [a few limitations](https://github.com/parke/lxroot/wiki/limitations).
 
 
 ### Learn more
