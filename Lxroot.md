@@ -5,7 +5,7 @@
 
 `lxroot` is a lightweight alternative to `chroot`, Docker, and other software virtualization tools.
 
-`lxroot` allows a non-root user to quickly and easily create a "chroot-style" virtual software environment (via Linux namespaces), and then run one or more programs (a "guest userland") inside that environment.
+`lxroot` allows a non-root user to easily and safely create a "chroot-style" virtual software environment (via Linux namespaces), and then run one or more programs (a "guest userland") inside that environment.
 
 `lxroot` has many different [use cases](https://github.com/parke/lxroot/wiki/use_cases).
 
@@ -30,8 +30,8 @@ The below table summarizes the Linux distributions that I have used as guests wi
 |  :--           |  :-:                    |  :-:                    |  :-:                  |
 |  Alpine        |  yes                    |  yes                    |  yes                  |
 |  Arch          |  yes                    |  yes                    |  yes                  |
-|  Ubuntu        |  work in progress       |  work in progress       |  unknown              |
-|  Void          |  yes                    |  yes                    |  maybe??              |
+|  Ubuntu        |  work in progress       |  work in progress       |  probably             |
+|  Void          |  yes                    |  yes                    |  probably             |
 
 Other Linux distributions may also work inside `lxroot`.  (Some level of custom shimming may be required.)
 
