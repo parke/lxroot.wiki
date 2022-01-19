@@ -7,7 +7,31 @@
 
 `lxroot` allows a non-root user to easily and safely create a "chroot-style" virtual software environment (via Linux namespaces), and then run one or more programs (a "guest userland") inside that environment.
 
-`lxroot` has many different [use cases](https://github.com/parke/lxroot/wiki/use_cases).
+###  Quickstart tutorial
+
+**Introduction**
+
+If you are running Linux on x86_64, then the quickest way to start using `lxroot` is to use [**`vland`**](https://github.com/parke/vland).  `vland` is a convenience wrapper that automates many of the steps involved in using `lxroot`.
+
+The below tutorial: installs Arch Linux on a guest named `arch-guest`; installs the `chromium` package on the guest; and finally, runs `chromium` web browser on the guest.
+
+**Commands**
+
+```
+$  wget  https://github.com/parke/vland/raw/main/vland
+$  /bin/sh  vland  --create  arch  arch-guest
+$  /bin/sh  vland  --pkg  arch-guest  install  chromium
+$  /bin/sh  vland  arch-guest  -nx  --  chromium
+```
+
+`vland` can also build, install, and run packages inside the guest:
+
+```
+$  /bin/sh  vland  --pkg  arch-guest  build-install  lua
+$  /bin/sh  vland  arch-guest  --  lua  -v
+```
+
+These are just a few of `lxroot`'s [many use cases](https://github.com/parke/lxroot/wiki/use_cases).
 
 
 ### Videos
