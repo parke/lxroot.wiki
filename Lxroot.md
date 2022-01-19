@@ -28,6 +28,8 @@ $  /bin/sh  vland  --pkg  arch-guest  build-install  lua
 $  /bin/sh  vland  arch-guest  --  lua  -v
 ```
 
+`lxroot` is a small C++ program.  `vland` is a single file Dash shell script.  Both run without root access.
+
 Learn more by reading the [**`vland` tutorial**](https://github.com/parke/vland/wiki/tutorial) and the [**`lxroot` tutorial**](https://github.com/parke/lxroot/wiki/tutorial).
 
 
