@@ -19,7 +19,7 @@ $  /bin/sh  vland  --pkg  arch-guest  install  chromium
 $  /bin/sh  vland  arch-guest  -nx  --  chromium
 ```
 
-The above commands will use `vland` to: create an Arch Linux guest named `arch-guest`, and then install and run the Chromium web browser.  (The guest will be created in `$HOME/.local/vland`.)
+The above commands will use `vland` to: create an Arch Linux guest named `arch-guest`, and then install and run the Chromium web browser.  (The guest will be created inside `$HOME/.local/vland`.)
 
 `vland` can also build, install, and run packages inside a guest.  For example, the below commands will build and install Arch Linux's `lua` package:
 
