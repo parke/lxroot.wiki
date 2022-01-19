@@ -3,25 +3,14 @@
 
 ### About Lxroot
 
-`lxroot` is a lightweight alternative to `chroot`, Docker, and other software virtualization tools.
+`lxroot` is a lightweight and safe alternative to `chroot`, Docker, and other software virtualization tools.
 
 `lxroot` allows a non-root user to easily and safely create a "chroot-style" virtual software environment (via Linux namespaces), and then run one or more programs (a "guest userland") inside that environment.
 
+
 ###  Quickstart tutorial
 
-**Introduction**
-
-If you are running Linux on `x86_64`, then the quickest way to start using `lxroot` is to use [**`vland`**](https://github.com/parke/vland).  `vland` is a convenience wrapper around `lxroot`.
-
-`lxroot` can run any architecture.  At present, `vland` supports only `x86_64`.  `vland` could certainly be extended to support other architectures.
-
-The below commands will:
--  download `vland`,
--  install Arch Linux on a guest named `arch-guest`,
--  install the `chromium` package on the guest,
--  run the `chromium` web browser on the guest.
-
-**Commands**
+`vland` is a convenience wrapper around `lxroot`.  The quickest way to start using `lxroot` is to use `vland`.  For example:
 
 ```
 $  wget  https://github.com/parke/vland/raw/main/vland
@@ -30,14 +19,16 @@ $  /bin/sh  vland  --pkg  arch-guest  install  chromium
 $  /bin/sh  vland  arch-guest  -nx  --  chromium
 ```
 
-`vland` can also build, install, and run packages inside a guest.  For example:
+The above commands will use `vland` to: create an Arch Linux guest named `arch-guest`, and then install and run the Chromium web browser.
+
+`vland` can also build, install, and run packages inside a guest.  For example, the below commands will build and install Arch Linux's `lua` package:
 
 ```
 $  /bin/sh  vland  --pkg  arch-guest  build-install  lua
 $  /bin/sh  vland  arch-guest  --  lua  -v
 ```
 
-These are just a few of `lxroot`'s [many use cases](https://github.com/parke/lxroot/wiki/use_cases).
+Learn more by reading the [**`vland` tutorial**](https://github.com/parke/vland/wiki/tutorial) and the [**`lxroot` tutorial**](https://github.com/parke/lxroot/wiki/tutorial).
 
 
 ### Videos
