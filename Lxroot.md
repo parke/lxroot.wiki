@@ -11,9 +11,15 @@
 
 **Introduction**
 
-If you are running Linux on x86_64, then the quickest way to start using `lxroot` is to use [**`vland`**](https://github.com/parke/vland).  `vland` is a convenience wrapper that automates many of the steps involved in using `lxroot`.
+If you are running Linux on `x86_64`, then the quickest way to start using `lxroot` is to use [**`vland`**](https://github.com/parke/vland).  `vland` is a convenience wrapper around `lxroot`.
 
-The below tutorial: installs Arch Linux on a guest named `arch-guest`; installs the `chromium` package on the guest; and finally, runs `chromium` web browser on the guest.
+`lxroot` can run any architecture.  At present, `vland` supports only `x86_64`.  `vland` could certainly be extended to support other architectures.
+
+The below commands will:
+-  download `vland`,
+-  install Arch Linux on a guest named `arch-guest`,
+-  install the `chromium` package on the guest,
+-  run the `chromium` web browser on the guest.
 
 **Commands**
 
@@ -24,7 +30,7 @@ $  /bin/sh  vland  --pkg  arch-guest  install  chromium
 $  /bin/sh  vland  arch-guest  -nx  --  chromium
 ```
 
-`vland` can also build, install, and run packages inside the guest:
+`vland` can also build, install, and run packages inside a guest.  For example:
 
 ```
 $  /bin/sh  vland  --pkg  arch-guest  build-install  lua
@@ -37,13 +43,6 @@ These are just a few of `lxroot`'s [many use cases](https://github.com/parke/lxr
 ### Videos
 
 -  Lxroot presentation at PackagingCon 2021:  [**abstract**](https://pretalx.com/packagingcon-2021/talk/PMPUSW/)  |  [**slides**](https://pretalx.com/media/packagingcon-2021/submissions/PMPUSW/resources/20211110_Lxroot_7ILURuB.pdf)  |  [**video**](https://www.youtube.com/watch?v=1rw7ww0k_mk)
-
-
-### Lxroot and `vland`
-
-While you can run `lxroot` directly, I recommend learning `vland` first.
-
-[**`vland`**](https://github.com/parke/vland) is a virtual userland manager.  `vland` is implemented as a convenience wrapper around `lxroot`.  `vland` can automatically download, install, and configure a guest userland for use with `lxroot`.  Both `vland` and `lxroot` operate without root access.
 
 
 ###  Supported guest Linux distributions
